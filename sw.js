@@ -1,4 +1,4 @@
-const CACHE = 'yn-trip-v4';
+const CACHE = 'yn-trip-v5';
 const ASSETS = ['./', './index.html', './plan-2p.html', './plan-2p-km.html', './manifest.json', './manifest-2p.json', './manifest-2p-km.json', './icon.svg'];
 
 self.addEventListener('install', e => {
