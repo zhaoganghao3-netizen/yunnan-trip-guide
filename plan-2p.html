@@ -973,7 +973,7 @@ function toast(msg){
 
 // ==================== 离线缓存 ====================
 if('serviceWorker' in navigator){
-  addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+  addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=4').catch(()=>{}));
 }
 </script>
 </body>
