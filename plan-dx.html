@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>滇西自驾攻略 · 2人版(芒市进腾冲出)</title>
+<meta name="description" content="2026年12月滇西9天2人自驾:芒市·瑞丽·腾冲,含每日时间线、交通票价、门票、美食与气候提示,可离线使用。">
+<meta name="theme-color" content="#1a5276">
+<meta property="og:title" content="云南旅行随身攻略 · 2026.12.5-12.13">
+<meta property="og:description" content="芒市·瑞丽·腾冲 9天2人自驾,离线可用。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏔️</text></svg>">
+<link rel="manifest" href="manifest-dx.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="滇西2人">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+:root{
+  --blue:#1a5276; --blue2:#2e86c1; --light:#eaf2f8; --bg:#f0f4f8;
+  --card:#fff; --text:#222; --gray:#888; --line:#e3e9ef;
+  --accent:#e67e22;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.6;padding-bottom:70px}
+header{background:linear-gradient(135deg,#1a5276,#27ae60);color:#fff;padding:18px 16px 16px;position:sticky;top:0;z-index:10;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+header h1{font-size:19px;font-weight:600}
+header .sub{font-size:12.5px;opacity:.85;margin-top:4px}
+header .count{margin-top:8px;font-size:12px;background:rgba(255,255,255,.15);display:inline-block;padding:3px 10px;border-radius:12px}
+main{padding:12px;max-width:640px;margin:0 auto}
+.tab-page{display:none}
+.tab-page.active{display:block}
+.card{background:var(--card);border-radius:12px;margin-bottom:12px;box-shadow:0 1px 4px rgba(26,82,118,.08);overflow:hidden}
+.card .hd{padding:10px 14px;border-bottom:1px solid var(--line);font-weight:600;font-size:15px;color:var(--blue);display:flex;align-items:center;gap:6px}
+.card .bd{padding:12px 14px}
+.badge{display:inline-block;background:var(--light);color:var(--blue);border-radius:6px;padding:2px 8px;font-size:12px;margin-right:6px}
+.badge.warn{background:#fdebd0;color:#b9770e}
+.day-chip-bar{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;-webkit-overflow-scrolling:touch}
+.day-chip{flex:0 0 auto;background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:6px 14px;font-size:13px;color:#555;cursor:pointer;white-space:nowrap}
+.day-chip.active{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
+.day-title{font-size:16px;font-weight:700;color:var(--blue);margin:6px 2px 10px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.timeline{position:relative;padding-left:0}
+.item{display:flex;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:none}
+.item .t{flex:0 0 52px;color:var(--blue2);font-weight:600;font-size:13px;padding-top:2px}
+.item .c{flex:1}
+.item .c b{font-weight:600;display:block;font-size:14.5px}
+.item .c .d{font-size:13px;color:#555;margin-top:2px}
+.item .c .m{font-size:12px;color:var(--gray);margin-top:2px}
+.pname{cursor:pointer}
+.pname:active{opacity:.65}
+.pico{font-size:11px;margin-left:3px;background:var(--light);border-radius:8px;padding:1px 6px;vertical-align:1px}
+.tk{display:inline-block;background:#fef9e7;color:#b9770e;border:1px solid #f5e6c8;border-radius:6px;padding:1px 8px;font-size:12px;margin-top:4px;margin-right:4px}
+.pr{display:inline-block;background:#eafaf1;color:#1e8449;border:1px solid #d5f5e3;border-radius:6px;padding:1px 8px;font-size:12px;margin-top:4px}
+.navrow{margin-top:6px;display:flex;gap:8px;flex-wrap:wrap}
+.navbtn{display:inline-flex;align-items:center;gap:4px;border:none;border-radius:14px;padding:4px 12px;font-size:12.5px;cursor:pointer;text-decoration:none}
+.navbtn.g{background:var(--light);color:var(--blue)}
+.navbtn.a{background:#f5f5f5;color:#333}
+/* 介绍弹层 */
+.sheet-mask{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;display:none;align-items:flex-end}
+.sheet-mask.show{display:flex}
+.sheet{background:#fff;width:100%;max-width:640px;margin:0 auto;border-radius:16px 16px 0 0;max-height:80vh;display:flex;flex-direction:column;animation:up .25s ease}
+@keyframes up{from{transform:translateY(50px);opacity:.5}to{transform:translateY(0);opacity:1}}
+.sheet .grab{width:40px;height:4px;background:#ddd;border-radius:2px;margin:8px auto 0;flex:0 0 auto}
+.sheet-hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:10px 16px 2px;flex:0 0 auto}
+.sheet-hd .cat{font-size:11px;color:#1e8449;background:#eafaf1;border-radius:10px;padding:2px 8px;display:inline-block}
+.sheet-hd .nm{font-size:18px;font-weight:700;margin-top:5px}
+.sheet-x{border:none;background:#f2f2f2;border-radius:50%;width:30px;height:30px;font-size:13px;cursor:pointer;flex:0 0 auto}
+.sheet-bd{padding:4px 16px 10px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.sheet-bd .intro{font-size:14px;color:#333;padding:8px 0 2px}
+.sheet-row{display:flex;gap:8px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.sheet-row:last-child{border-bottom:none}
+.sheet-row .k{flex:0 0 74px;color:var(--blue);font-weight:600}
+.sheet-ft{display:flex;gap:10px;padding:10px 16px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);flex:0 0 auto}
+.sheet-ft .navbtn{flex:1;justify-content:center;padding:8px 0;font-size:14px}
+/* 美食列表 */
+.food-grp .gt{font-size:13px;color:var(--blue);font-weight:600;margin:12px 14px 2px}
+.food-row{padding:10px 14px;border-bottom:1px solid var(--line);cursor:pointer;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.food-row:last-child{border-bottom:none}
+.food-row:active{background:var(--light)}
+.food-row .fn{font-size:14.5px;font-weight:600}
+.food-row .ft{font-size:12px;color:var(--gray);margin-top:2px}
+.food-row .fp{flex:0 0 auto;font-size:12px;color:var(--accent);font-weight:600;text-align:right;max-width:45%}
+.check-grp{margin-bottom:6px}
+.check-grp .gt{font-size:13px;color:var(--blue);font-weight:600;margin:10px 2px 4px}
+label.ck{display:flex;align-items:center;gap:10px;padding:8px 2px;border-bottom:1px solid #f2f5f8;cursor:pointer;font-size:14px}
+label.ck input{width:18px;height:18px;accent-color:var(--blue2);flex:0 0 auto}
+label.ck .done{color:#aaa;text-decoration:line-through}
+.progress{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:4px 0 8px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--blue2),#5dade2);border-radius:3px;transition:width .3s}
+.tel-card{display:flex;justify-content:space-between;align-items:center;padding:11px 14px;border-bottom:1px solid var(--line)}
+.tel-card:last-child{border-bottom:none}
+.tel-card .n{font-size:14px}
+.tel-card .n small{display:block;color:var(--gray);font-size:12px}
+.tel-card a{background:var(--light);color:var(--blue);text-decoration:none;border-radius:14px;padding:4px 14px;font-size:13px;font-weight:600}
+.phrase{padding:9px 14px;border-bottom:1px solid var(--line);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.phrase:last-child{border-bottom:none}
+.phrase .jp{font-size:14.5px}
+.phrase .zh{font-size:12px;color:var(--gray)}
+.phrase:active{background:var(--light)}
+table.bd2{width:100%;border-collapse:collapse;font-size:13px}
+table.bd2 th,table.bd2 td{border:1px solid var(--line);padding:6px 8px;text-align:left}
+table.bd2 th{background:var(--light);color:var(--blue)}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:10}
+.bottom .tab{flex:1;text-align:center;padding:8px 0 6px;font-size:11px;color:#999;cursor:pointer}
+.bottom .tab .ico{display:block;font-size:20px;line-height:1.3}
+.bottom .tab.active{color:var(--blue);font-weight:600}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:rgba(0,0,0,.75);color:#fff;font-size:13px;padding:8px 18px;border-radius:20px;opacity:0;pointer-events:none;transition:opacity .3s;z-index:60}
+.toast.show{opacity:1}
+.chip-date{font-size:11px;opacity:.75;margin-left:1px}
+.day-chip.is-today{border-color:#a9dfbf;background:#eafaf1;color:#1e8449;font-weight:600}
+.mode-bar{display:flex;gap:8px;margin:0 2px 10px}
+.mode-btn{flex:1;border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:7px 0;font-size:13px;color:#555;cursor:pointer}
+.mode-btn.active{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
+@media (prefers-color-scheme: dark){
+  :root{--blue:#8fc1e3;--blue2:#5dade2;--light:#1e2a33;--bg:#0f1519;--card:#161e24;--text:#e8e8e8;--gray:#9aa5ad;--line:#243039}
+  header{background:linear-gradient(135deg,#12303f,#1e6b46)}
+  table.bd2 th{background:#1e2a33}
+  .sheet,.bottom{background:var(--card)}
+  .sheet-x,.navbtn.a{background:#243039;color:#ddd}
+  .toast{background:rgba(255,255,255,.9);color:#111}
+  .tk{background:#332b1a;color:#e0b96a;border-color:#4a3d22}
+  .pr{background:#173326;color:#7fd1a3;border-color:#24503a}
+}
+@media print{
+  @page{size:A4;margin:12mm}
+  .bottom,.navrow,.day-chip-bar,.mode-bar,header .count{display:none!important}
+  .tab-page{display:block!important}
+  body{background:#fff;padding:0}
+  .card{box-shadow:none;border:1px solid #ddd;break-inside:avoid;page-break-inside:avoid}
+  header{position:static;background:#1a5276!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌴 滇西自驾旅行攻略</h1>
+  <div class="sub">2026.12.5-12.13 · 芒市·瑞丽·腾冲 · 2人</div>
+  <div class="count" id="countdown">距离出发:计算中…</div>
+</header>
+
+<main>
+  <!-- ============ 行程 ============ -->
+  <div class="tab-page active" id="page-plan">
+    <div class="card">
+      <div class="hd">🗺️ 行程总览</div>
+      <div class="bd">
+        <div style="margin-bottom:6px"><span class="badge">✈️ 去</span> 12/5(六) 杭州12:55→芒市16:40</div>
+        <div style="margin-bottom:6px"><span class="badge">🛫 回</span> 12/13(日) 腾冲08:05→杭州11:25</div>
+        <div style="margin-bottom:6px"><span class="badge">🏠 出发地</span>兰溪 09:10出发→金华站10:07高铁→杭州东11:01→地铁19号线→萧山T4</div>
+        <div style="margin-bottom:6px"><span class="badge">🧳 免费托运20kg</span>经济舱每人20kg;手提1件;特产都塞箱子</div>
+        <div style="font-size:12px;color:var(--gray);margin-top:6px">🏨 芒市2晚(12/5)→瑞丽2晚(12/7)→和顺2晚(12/9)→腾冲2晚(12/11)</div>
+        <div style="font-size:12px;color:#b9770e;margin-top:4px">⚠️ 海拔:芒市900→瑞丽800→腾冲1640→火山2072;全程低海拔,不用担心高反</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">🏨 住宿计划(均未订,价格以实时为准)</div>
+      <div class="bd" style="font-size:13.5px">
+        <div><b>芒市 · 越玲大酒店</b> · 12/5-12/7 · 2晚</div>
+        <div style="margin-top:4px">含早餐 · ¥436/2晚 · 免费停车 · 近市区夜市</div>
+        <div style="margin-top:4px;color:#b9770e">⚠️ 含早,12/7 吃完再走;去瑞丽前加满油</div>
+        <div style="margin:8px 0 2px"><b>瑞丽 · YA0·耀住设计师Hotel(财富广场店)</b> · 12/7-12/9 · 2晚</div>
+        <div>¥257/2晚 · 近市区,吃饭方便</div>
+        <div style="margin-top:4px;color:#b9770e">⚠️ 无早;边境城市,出门带身份证</div>
+        <div style="margin:8px 0 2px"><b>腾冲 · 和顺头坡1号美宿(和顺古镇店)</b> · 12/9-12/11 · 2晚</div>
+        <div>¥362/2晚 · 古镇内,车停古镇外停车场</div>
+        <div style="margin-top:4px;color:#b9770e">⚠️ 古镇石板路,行李箱不好拖;问民宿能不能接</div>
+        <div style="margin:8px 0 2px"><b>腾冲 · 格林豪泰(热海温泉机场路店)</b> · 12/11-12/13 · 2晚</div>
+        <div>¥329/2晚 · 近机场,12/13 早班机方便</div>
+        <div style="margin-top:4px;color:#b9770e">⚠️ 12/13 05:50 出发,提前约车或问前台</div>      </div>
+    </div>
+    <div class="card">
+      <div class="hd">🏨 住宿推荐(民宿优先)</div>
+      <div class="bd">
+        <table class="bd2">
+          <tr><th>城市</th><th>住哪</th><th>推荐类型</th><th>参考价/间</th></tr>
+          <tr><td>芒市×2晚</td><td>越玲大酒店</td><td>含早,免费停车</td><td>¥436/2晚</td></tr>
+          <tr><td>瑞丽×2晚</td><td>YA0·耀住设计师Hotel</td><td>市区,吃饭方便</td><td>¥257/2晚</td></tr>
+          <tr><td>和顺×2晚</td><td>头坡1号美宿</td><td>古镇内,石板路</td><td>¥362/2晚</td></tr>
+          <tr><td>腾冲×2晚</td><td>格林豪泰(机场路店)</td><td>近机场,早班机方便</td><td>¥329/2晚</td></tr>        </table>
+        <div style="font-size:12px;color:var(--gray);margin-top:8px">4家计划、共8晚(均未订,尽早锁价);只有芒市含早;和顺住古镇内,晚上安静</div>
+        <div style="font-size:12.5px;margin-top:8px;color:#b9770e">🛎️ 订房必问:① 空调/电热毯有没有 ② 热水24h还是限时 ③ 含早吗、几点 ④ 能否寄存行李 ⑤ 和顺古镇内能否开车到门口、有没有三轮车接 ⑥ 退改政策
+        <div style="font-size:12px;color:var(--gray);margin-top:6px">想住讲究点:腾冲石头纪(温泉别墅)、和顺柏联温泉酒店;价格以平台实时为准</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">💡 小提示</div>
+      <div class="bd" style="font-size:13px;color:#555">点行程里带 <span class="pico">📖</span> 的名字可看景点介绍、门票和开放时间;🎫=门票价 💰=花费<br><b>重点</b>:这趟主要吃——芒市傣味、瑞丽缅味、腾冲大救驾;景点按体力挑,不赶<br><b>银杏村</b>:12月初是尾声,去前问民宿叶子掉没,掉光就别跑40km<br><b>北海湿地</b>:已砍,和火山二选一选火山<br><b>温泉</b>:浴谷268/人,和门票分开买;带泳衣</div>
+    </div>
+    <div class="card">
+      <div class="hd">👥 2人出行怎么订</div>
+      <div class="bd" style="font-size:13px"><div><b>房间</b>:1间双床够;和顺住古镇内,石板路不好拖箱,问民宿能不能接</div><div style="margin-top:6px"><b>用车</b>:轿车够用,山路白天走;瑞丽→腾冲200km,加满油</div><div style="margin-top:6px"><b>门票</b>:一寨两国、莫里带身份证;热海门票和温泉分开</div><div style="margin-top:6px;color:#b9770e">⚠️ 12/12 还车17:30,确认门店营业到几点</div></div>
+    </div>
+    <div class="card">
+      <div class="hd">🔀 下午空档怎么用</div>
+      <div class="bd" style="font-size:13px"><div><b>12/6 芒市下午</b>:① 酒店午休(推荐) ② 银塔拍照 ③ 夜市早去</div><div style="margin-top:6px"><b>12/8 瑞丽下午</b>:① 市区咖啡 ② 瑞丽江边 ③ 早点吃缅味</div><div style="margin-top:6px"><b>12/11 腾冲下午</b>:① 和顺喝茶 ② 民宿休息 ③ 市区买特产</div><div style="margin-top:6px;color:#b9770e">⚠️ 12月滇西白天20℃,下午晒,别硬逛</div></div>
+    </div>
+    <div class="day-chip-bar" id="dayChips"></div>
+    <div id="dayDetail"></div>
+  </div></div>
+
+  <!-- ============ 交通 ============ -->
+  <div class="tab-page" id="page-trans">
+    <div class="card">
+      <div class="hd">🚄 车票购买总表(照着买)</div>
+      <div class="bd">
+        <table class="bd2" id="trainTable"></table>
+        <div style="font-size:12px;color:var(--gray);margin-top:8px">票价(二等):金华⇄杭州东¥60-100</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">🚕 市内交通(2人自驾版)</div>
+      <div class="bd" style="font-size:13.5px">
+        <div>✈️ 芒市机场⇄市区:约10分钟,很近</div>
+        <div style="margin-top:6px">🚗 芒市→瑞丽:100km,1.5h,高速+国道</div>
+        <div style="margin-top:6px">🚗 瑞丽→腾冲:200km,3.5h,山路弯多</div>
+        <div style="margin-top:6px">🏘️ 腾冲⇄和顺:10分钟;古镇外停车</div>
+        <div style="margin-top:6px">✈️ 腾冲机场⇄市区:15分钟,12/13早上约车</div>
+        <div style="margin-top:6px">🚕 12/13 酒店⇄机场:打车¥30-40</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">🚗 自驾可行性(分段)</div>
+      <div class="bd">
+        <table class="bd2">
+          <tr><th>路段</th><th>适合自驾?</th><th>说明</th></tr>
+          <tr><td>芒市→瑞丽</td><td>✅ 可以</td><td>约100km,1.5h,高速好走</td></tr>
+          <tr><td>瑞丽→腾冲</td><td>⚠️ 谨慎</td><td>约200km,3.5h,山路弯多</td></tr>
+          <tr><td>腾冲→和顺</td><td>✅ 适合</td><td>10分钟,古镇外停车</td></tr>
+          <tr><td>腾冲→火山</td><td>✅ 适合</td><td>约25km,半小时</td></tr>
+          <tr><td>腾冲→热海</td><td>✅ 适合</td><td>约15km,20分钟</td></tr>
+          <tr><td>腾冲→银杏村</td><td>⚠️ 山路</td><td>40km,约1h,弯多</td></tr>
+        </table>
+        <div style="font-size:12.5px;margin-top:8px;color:#b9770e">🚗 本行程自驾8天:12/5芒市机场取,12/12腾冲还(一嗨轿车,¥1,250)</div>
+        <div style="font-size:12px;color:var(--gray);margin-top:6px">租车:芒市机场取、腾冲门店还;异地还车费确认含不含;建议买全险;12月滇西不用防滑链</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">🚗 自驾注意(全程)</div>
+      <div class="bd" style="font-size:13px">
+        <div><b>取车</b>:12/5 17:10 芒市机场取车(一嗨,8天¥1,250);绕车拍视频、记油量;确认全险、异地还车费</div>
+        <div style="margin-top:6px"><b>还车</b>:12/12 17:30 腾冲门店;加满油、拍油表;确认门店营业到几点</div>
+        <div style="margin-top:6px"><b>限速</b>:高速100-120;国道60-80;进村40,有减速带</div>
+        <div style="margin-top:6px"><b>停车</b>:酒店/民宿基本免费;和顺古镇车停镇外停车场;景区停车¥10-20</div>
+        <div style="margin-top:6px"><b>夜路</b>:12月18:40天黑;瑞丽→腾冲200km山路,务必白天走</div>
+        <div style="margin-top:6px"><b>其他</b>:边境检查站带身份证;瑞丽加油站少,进城前加满;山路弯多别超车</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">🚐 滇西城市间怎么开</div>
+      <div class="bd" style="font-size:13px">
+        <div><b>芒市→瑞丽</b>:约100km,1.5h,高速+国道,好走</div>
+        <div style="margin-top:6px"><b>瑞丽→腾冲</b>:约200km,3.5h,山路弯多,白天走</div>
+        <div style="margin-top:6px"><b>腾冲周边</b>:和顺10分钟、火山30分钟、热海20分钟、银杏村1小时</div>
+        <div style="margin-top:6px;color:#b9770e">⚠️ 瑞丽加油站少,出城前加满;边境带身份证</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">⚠️ 购票提醒</div>
+      <div class="bd" style="font-size:13.5px">
+        <div>① 车票2段:12/5金华→杭州东、12/13杭州东→金华;开售就买</div>
+        <div style="margin-top:6px">② 机票:12/5 杭州12:55→芒市;12/13 腾冲08:05→杭州</div>
+        <div style="margin-top:6px">③ 租车:芒市取、腾冲还,确认异地费含不含;12/12 17:30还车</div>
+        <div style="margin-top:6px">④ 一寨两国/莫里带身份证;热海门票和温泉分开买</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 美食 ============ -->
+  <div class="tab-page" id="page-food">
+    <div class="card">
+      <div class="hd">📍 城市美食地图(点名字导航)</div>
+      <div class="bd" id="foodMap" style="font-size:13px"></div>
+    </div>
+    <div class="card">
+      <div class="hd">🍜 美食清单(点开看详情)</div>
+      <div class="bd" style="padding:0" id="foodList"></div>
+    </div>
+    <div class="card">
+      <div class="hd">🗣️ 点餐技巧</div>
+      <div class="bd">
+        <div style="font-size:13.5px">🌶️ 云南菜偏辣偏咸,全家点菜统一说一句"<b>微辣/不辣</b>"即可,都是熟食无生食顾虑</div>
+        <div style="font-size:13.5px;margin-top:6px">🍄 菌子火锅12月只有<b>冷冻菌</b>(鲜菌季是7-9月);高原上少喝酒、多喝汤水</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 清单 ============ -->
+  <div class="tab-page" id="page-check">
+    <div class="card">
+      <div class="hd">✅ 行李清单(打勾自动保存)</div>
+      <div class="bd">
+        <div class="progress"><i id="progBar" style="width:0%"></i></div>
+        <div style="font-size:12px;color:var(--gray);margin-bottom:4px" id="progText">0/0 已勾选</div>
+        <div id="checkList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 工具 ============ -->
+  <div class="tab-page" id="page-tools">
+    <div class="card">
+      <div class="hd">🏔️ 海拔与气候</div>
+      <div class="bd">
+        <table class="bd2">
+          <tr><th>地点</th><th>海拔</th></tr>
+          <tr><td>芒市</td><td>900m</td></tr>
+          <tr><td>瑞丽</td><td>800m</td></tr>
+          <tr><td>腾冲</td><td>1640m</td></tr>
+          <tr><td>和顺古镇</td><td>1600m</td></tr>
+          <tr><td>火山地质公园</td><td>2072m</td></tr>
+          <tr><td>热海景区</td><td>1520m</td></tr>
+          <tr><td>银杏村</td><td>1900m</td></tr>
+        </table>
+        <div style="font-size:13px;margin-top:10px">
+          <div>🌡️ <b>气候</b>:芒市/瑞丽白天20-25℃,短袖+薄外套;腾冲白天18℃,早晚5-8℃要加外套</div>
+          <div style="margin-top:6px">☀️ <b>防晒</b>:紫外线强,帽子、墨镜、防晒霜都带上</div>
+          <div style="margin-top:6px">🦟 <b>防蚊</b>:莫里雨林、江边蚊子多,带驱蚊液、穿长裤</div>
+          <div style="margin-top:6px">♨️ <b>温泉</b>:泡前冲澡,每次不超过20分钟;饭后1小时;带泳衣</div>
+          <div style="margin-top:6px">🪪 <b>边境</b>:瑞丽、姐告随身带身份证,不越界、不拍哨所</div>
+          <div style="margin-top:6px">🚗 <b>山路</b>:瑞丽→腾冲弯多,白天走,别赶夜路</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">🏥 就近医院 · 投诉 · 天气</div>
+      <div class="bd" style="font-size:13.5px">
+        <div>🏥 芒市:德宏州人民医院(市区10分钟)</div>
+        <div style="margin-top:6px">🏥 瑞丽:瑞丽市人民医院(市区10分钟)</div>
+        <div style="margin-top:6px">🏥 腾冲:腾冲市人民医院(市区10分钟)</div>
+        <div style="margin-top:6px">📞 <a href="tel:12345">12345</a> 政务/旅游投诉 · <a href="tel:12301">12301</a> 全国旅游服务</div>
+        <div style="margin-top:6px">🌦️ 天气:出门前查手机天气;滇西12月少雨,瑞丽偏热</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">🎫 门票明细(1人)</div>
+      <div class="bd">
+        <table class="bd2" id="ticketTable"></table>
+        <div style="font-size:12px;color:var(--gray);margin-top:8px" id="tkNote"></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">🗣️ 当地话(点一下复制)</div>
+      <div class="bd" id="phraseList" style="font-size:13.5px"></div>
+    </div>
+    <div class="card">
+      <div class="hd">🧾 旅行记账</div>
+      <div class="bd" style="font-size:13.5px">
+        <div>每天花的钱记一下:自动算今日支出、分类占比、还剩多少。</div>
+        <a href="ledger.html" style="display:inline-block;margin-top:10px;background:var(--blue);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600">打开记账 ›</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 预算 ============ -->
+  <div class="tab-page" id="page-budget">
+    <div class="card">
+      <div class="hd">🧾 预估费用(2人,均未订)</div>
+      <div class="bd">
+        <table class="bd2">
+          <tr><th>项目</th><th>金额</th><th>说明</th></tr>
+          <tr><td>机票</td><td>¥3,500</td><td>2人,芒市进腾冲出,人均1,750</td></tr>
+          <tr><td>住宿8晚</td><td>¥1,384</td><td>芒市436+瑞丽257+和顺362+腾冲329</td></tr>
+          <tr><td>必付门票</td><td>¥526</td><td>一寨40+莫里50+和顺55+火山40+热海78,×2</td></tr>
+          <tr><td>备用(温泉/银杏村)</td><td>¥400</td><td>浴谷温泉268/人、银杏村40/人,看情况</td></tr>
+          <tr style="font-weight:700;background:var(--light)"><td>小计</td><td>¥5,810</td><td>人均2,905</td></tr>
+        </table>
+        <div style="font-size:12.5px;margin-top:8px">🚗 自驾(12/5芒市机场取-12/12腾冲还,8天):高铁2人¥296 + 接驳¥140 + 租车¥1,250 + 油路¥600 + 打车¥40 = <b>¥2,326</b><b>¥2,630</b></div>
+        <div style="font-size:12px;color:var(--gray);margin-top:6px">再加餐饮¥1,600、保险、备用:2人合计约¥0.97-1.02万,人均¥4,850-5,100</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">🎫 门票明细(1人)</div>
+      <div class="bd">
+        <table class="bd2" id="ticketTable"></table>
+        <div style="font-size:12px;color:var(--gray);margin-top:8px" id="tkNote">合计约¥508/人(不含可选项);60-69岁老人多数半价、70+免票,刷身份证核验;⚠️大索道需小程序抢票</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="hd">💴 预算总表(人均·人民币)</div>
+      <div class="bd">
+        <table class="bd2" id="budgetTable"></table>
+        <div style="font-size:12px;color:var(--gray);margin-top:8px">2人合计约¥0.99-1.04万;机票2,780(1,390/人);住宿4家共¥1,900,人均¥950;不含购物、演出</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div class="bottom">
+  <div class="tab active" data-t="plan"><span class="ico">📅</span>行程</div>
+  <div class="tab" data-t="trans"><span class="ico">🚄</span>交通</div>
+  <div class="tab" data-t="food"><span class="ico">🍜</span>美食</div>
+  <div class="tab" data-t="check"><span class="ico">✅</span>清单</div>
+  <div class="tab" data-t="tools"><span class="ico">🧰</span>工具</div>
+  <div class="tab" data-t="budget"><span class="ico">💴</span>预算</div>
+</div>
+
+<!-- 景点/美食介绍弹层 -->
+<div class="sheet-mask" id="sheetMask">
+  <div class="sheet">
+    <div class="grab"></div>
+    <div class="sheet-hd">
+      <div>
+        <span class="cat" id="shCat"></span>
+        <div class="nm" id="shNm"></div>
+      </div>
+      <button class="sheet-x" id="sheetX">✕</button>
+    </div>
+    <div class="sheet-bd" id="shBd"></div>
+    <div class="sheet-ft" id="shFt"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ==================== 行程数据(pr=花费,显示💰) ====================
+const DAYS=[
+{id:0, emoji:'✈️', title:'12/5 · 周六 兰溪→杭州→芒市', items:[
+  {t:'08:30', b:'起床+洗漱', d:'行李前一晚收好', nav:''},
+  {t:'09:20', b:'出发去金华站', d:'打车30-40分钟', nav:'金华站', pr:'¥60-80/车'},
+  {t:'10:07', b:'金华→杭州东 高铁', d:'54分钟,11:01到', nav:'杭州东站', pr:'¥74'},
+  {t:'11:10', b:'地铁19号线→萧山T4', d:'约25分钟', nav:'杭州萧山国际机场', pr:'¥9'},
+  {t:'11:40', b:'到机场·值机托运', d:'12:55起飞,20kg/人', nav:'杭州萧山国际机场'},
+  {t:'12:30', b:'安检→登机口', d:'', nav:''},
+  {t:'12:55', b:'起飞 杭州→芒市', d:'约3小时45分', nav:''},
+  {t:'16:40', b:'落地芒市机场', d:'', nav:'芒市机场'},
+  {t:'17:10', b:'机场取车', d:'一嗨;绕车拍视频、记油量', nav:'芒市机场', pr:'¥1,250/8天'},
+  {t:'17:50', b:'入住越玲大酒店', d:'放行李,歇一会', nav:'芒市', poi:'mangshi', pr:'¥436/2晚'},
+  {t:'18:30', b:'晚餐:傣味', d:'撒撇、香茅草烤鱼、菠萝饭', nav:'芒市', poi:'sapie', pr:'人均¥50-70'},
+  {t:'20:00', b:'新玩厂夜市', d:'泡鲁达、烤串、鲜榨果汁', nav:'新玩厂夜市', poi:'paoluda', pr:'人均¥20-30'},
+]},
+{id:1, emoji:'🛕', title:'12/6 · 周日 芒市市区', items:[
+  {t:'09:00', b:'起床+早餐', d:'酒店含早', nav:''},
+  {t:'10:00', b:'树包塔', d:'榕树包着佛塔,20分钟', nav:'树包塔', poi:'shubao', pr:'免费'},
+  {t:'11:00', b:'勐焕大金塔', d:'南传佛教金塔,顺时针绕塔', nav:'勐焕大金塔', poi:'dajinta', pr:'¥30'},
+  {t:'12:30', b:'午餐:傣味手抓饭', d:'', nav:'芒市', pr:'人均¥40-60'},
+  {t:'14:00', b:'回酒店午休', d:'芒市中午晒', nav:'芒市'},
+  {t:'16:00', b:'银塔', d:'白色佛塔,拍照好看', nav:'勐焕银塔', poi:'yintai', pr:'¥30'},
+  {t:'18:00', b:'晚餐', d:'傣味或缅味', nav:'芒市', pr:'人均¥40-60'},
+  {t:'19:30', b:'夜市再逛', d:'泡鲁达、烤豆腐', nav:'新玩厂夜市', poi:'paoluda', pr:'人均¥20-30'},
+]},
+{id:2, emoji:'🚗', title:'12/7 · 周一 芒市→瑞丽', items:[
+  {t:'08:30', b:'起床+早餐', d:'酒店含早', nav:''},
+  {t:'09:30', b:'退房·装车', d:'出发前加满油', nav:'芒市', pr:'油约¥150'},
+  {t:'10:00', b:'自驾去瑞丽', d:'约100km,1.5h', nav:'瑞丽', pr:'过路约¥30'},
+  {t:'11:30', b:'到瑞丽·入住', d:'放行李', nav:'瑞丽', poi:'ruili', pr:'¥257/2晚'},
+  {t:'12:00', b:'午餐:缅味', d:'甩粑粑、茶叶豆、缅式奶茶', nav:'瑞丽', pr:'人均¥30-50'},
+  {t:'14:00', b:'一寨两国', d:'一个寨子跨两国;带身份证', nav:'一寨两国', poi:'yizhai', pr:'¥40'},
+  {t:'17:00', b:'姐告口岸周边', d:'国门拍照,不越界', nav:'姐告口岸', poi:'jiegao', pr:'免费'},
+  {t:'18:30', b:'晚餐:傣味', d:'香茅草烤鱼、撒撇', nav:'瑞丽', pr:'人均¥50-70'},
+]},
+{id:3, emoji:'🌴', title:'12/8 · 周二 瑞丽周边', items:[
+  {t:'09:00', b:'起床+早餐', d:'酒店附近', nav:'瑞丽', pr:'人均¥15-25'},
+  {t:'10:00', b:'莫里热带雨林', d:'步行约2h;防滑鞋、驱蚊液', nav:'莫里热带雨林', poi:'moli', pr:'¥50'},
+  {t:'12:30', b:'午餐', d:'回市区', nav:'瑞丽', pr:'人均¥30-50'},
+  {t:'14:00', b:'瑞丽市区咖啡/休息', d:'不赶景点', nav:'瑞丽'},
+  {t:'16:30', b:'瑞丽江边走走', d:'看日落', nav:'瑞丽江', pr:'免费'},
+  {t:'18:30', b:'晚餐:缅味', d:'', nav:'瑞丽', pr:'人均¥40-60'},
+]},
+{id:4, emoji:'🏘️', title:'12/9 · 周三 瑞丽→腾冲', items:[
+  {t:'08:30', b:'起床+早餐', d:'', nav:'瑞丽', pr:'人均¥15-25'},
+  {t:'09:30', b:'退房·装车', d:'加满油', nav:'瑞丽', pr:'油约¥200'},
+  {t:'10:00', b:'自驾去腾冲', d:'约200km,3.5h;山路弯多', nav:'腾冲', pr:'过路约¥80'},
+  {t:'13:30', b:'到腾冲·午餐', d:'大救驾、饵丝', nav:'腾冲', poi:'daojiujia', pr:'人均¥30-50'},
+  {t:'15:00', b:'入住和顺民宿', d:'放行李', nav:'和顺古镇', poi:'heshun', pr:'¥362/2晚'},
+  {t:'16:00', b:'和顺古镇', d:'图书馆、弯楼子、小巷', nav:'和顺古镇', poi:'heshun', pr:'¥55'},
+  {t:'18:30', b:'晚餐:土锅子', d:'和顺或市区', nav:'和顺古镇', poi:'tuguozi', pr:'人均¥60-90'},
+]},
+{id:5, emoji:'🎖️', title:'12/10 · 周四 腾冲历史+银杏村(可选)', items:[
+  {t:'09:00', b:'起床+早餐', d:'饵丝或稀豆粉', nav:'和顺古镇', poi:'xidoufen', pr:'人均¥15-25'},
+  {t:'10:00', b:'国殇墓园', d:'保持安静,预留1小时', nav:'国殇墓园', poi:'guoshang', pr:'免费'},
+  {t:'11:00', b:'滇西抗战纪念馆', d:'看开放时间,周一闭馆', nav:'滇西抗战纪念馆', poi:'guoshang', pr:'免费'},
+  {t:'12:30', b:'午餐', d:'腾冲市区', nav:'腾冲', pr:'人均¥30-50'},
+  {t:'13:30', b:'银杏村(可选)', d:'40km约1h;叶子掉光就不去', nav:'银杏村', poi:'yinxing', pr:'¥40'},
+  {t:'16:30', b:'回和顺', d:'不去就在和顺喝茶', nav:'和顺古镇', poi:'heshun'},
+  {t:'18:00', b:'晚餐', d:'和顺古镇', nav:'和顺古镇', pr:'人均¥50-70'},
+]},
+{id:6, emoji:'🌋', title:'12/11 · 周五 火山地质公园', items:[
+  {t:'09:00', b:'起床+早餐', d:'', nav:'和顺古镇', pr:'人均¥15-25'},
+  {t:'10:00', b:'火山地质公园', d:'大空山爬台阶,约2-3小时', nav:'腾冲火山地质公园', poi:'huoshan', pr:'¥40'},
+  {t:'12:30', b:'午餐', d:'火山附近或回城', nav:'腾冲', pr:'人均¥30-50'},
+  {t:'14:00', b:'回民宿休息', d:'下午空出来', nav:'和顺古镇'},
+  {t:'16:00', b:'和顺喝茶/咖啡', d:'', nav:'和顺古镇', pr:'人均¥30-50'},
+  {t:'18:00', b:'晚餐', d:'腾冲市区', nav:'腾冲', pr:'人均¥50-70'},
+]},
+{id:7, emoji:'♨️', title:'12/12 · 周六 热海+温泉+还车', items:[
+  {t:'09:00', b:'起床+早餐', d:'', nav:'和顺古镇', pr:'人均¥15-25'},
+  {t:'09:30', b:'退房·装车', d:'行李放车上', nav:'和顺古镇'},
+  {t:'10:00', b:'热海景区', d:'大滚锅、珍珠泉;门票与温泉分开', nav:'热海景区', poi:'rehai', pr:'¥78'},
+  {t:'12:30', b:'午餐', d:'热海附近', nav:'腾冲', pr:'人均¥30-50'},
+  {t:'14:00', b:'浴谷温泉(可选)', d:'泡2小时;提前问票价', nav:'热海景区', poi:'rehai', pr:'约¥268/人'},
+  {t:'16:30', b:'回酒店取行李', d:'', nav:'腾冲'},
+  {t:'17:30', b:'还车', d:'加满油、拍油表;确认门店营业', nav:'腾冲', pr:'已含'},
+  {t:'18:30', b:'晚餐:大救驾', d:'', nav:'腾冲', poi:'daojiujia', pr:'人均¥30-50'},
+]},
+{id:8, emoji:'🛬', title:'12/13 · 周日 腾冲→杭州', items:[
+  {t:'05:50', b:'起床+退房', d:'前一晚收拾好', nav:'腾冲'},
+  {t:'06:10', b:'出发去驼峰机场', d:'约15分钟;提前约车', nav:'腾冲驼峰机场', pr:'¥30-40/车'},
+  {t:'06:40', b:'到机场·值机', d:'08:05起飞,20kg/人', nav:'腾冲驼峰机场'},
+  {t:'08:05', b:'起飞 腾冲→杭州', d:'约3小时20分', nav:''},
+  {t:'11:25', b:'落地杭州萧山', d:'', nav:'杭州萧山国际机场'},
+  {t:'12:10', b:'地铁19号线→杭州东', d:'约25分钟', nav:'杭州东站', pr:'¥9'},
+  {t:'13:40', b:'杭州东→金华 高铁', d:'约1小时', nav:'金华站', pr:'¥74'},
+  {t:'14:40', b:'到金华', d:'打车回兰溪', nav:'', pr:'¥60-80/车'},
+  {t:'15:30', b:'到家', d:'', nav:''},
+]},
+];;
+
+// ==================== 逐日安排(单一行程) ====================
+const DRIVE={};
+// 美食分组
+const POIS={
+// ---- 芒市 ----
+shubao:{cat:'spot', n:'树包塔', tk:'免费', hr:'全天',
+  intro:'一座佛塔被大榕树的气根整个包住,塔在树里、树在塔上,芒市最魔幻的一景。',
+  tip:'在市区,顺路看20分钟;周边不好停车,停远一点走过来'},
+dajinta:{cat:'spot', n:'勐焕大金塔', tk:'¥30', hr:'约8:00-19:00',
+  intro:'南传佛教金塔,建在雷牙让山顶,金色塔身在阳光下很出片。',
+  tip:'顺时针绕塔;进殿脱鞋;下午顺光,俯瞰芒市全景'},
+yintai:{cat:'spot', n:'勐焕银塔', tk:'¥30', hr:'约8:00-19:00',
+  intro:'白色佛塔群,和大金塔同一座山,风格完全不同,拍照好看。',
+  tip:'和大金塔有联票可问;台阶多,慢慢走'},
+mangshi:{cat:'spot', n:'芒市', tk:'-', hr:'全天',
+  intro:'德宏州府,傣族景颇族自治州,气候温暖,12月白天20℃+,满街棕榈树。',
+  tip:'树包塔、大金塔、银塔、夜市;吃的比景点多'},
+sapie:{cat:'food', n:'撒撇', price:'人均¥30-50', hr:'午晚',
+  tags:'傣味招牌·苦撒/柠檬撒',
+  intro:'牛苦肠水或柠檬汁做蘸水,配米线、牛肚、蔬菜,苦中带香,德宏人的待客菜。',
+  tip:'第一次吃选柠檬撒,苦撒味道重;配米线一起吃'},
+paoluda:{cat:'food', n:'泡鲁达', price:'¥10-15/杯', hr:'全天',
+  tags:'芒市甜品·必喝',
+  intro:'椰奶、西米、面包干、炼乳,冰镇一杯,甜到心里。',
+  tip:'夜市现做的最好;面包干要泡一下再吃'},
+// ---- 瑞丽 ----
+ruili:{cat:'spot', n:'瑞丽', tk:'-', hr:'全天',
+  intro:'中缅边境小城,满街缅文招牌,热带水果便宜,12月温暖。',
+  tip:'带好身份证;姐告口岸周边不要越界拍照'},
+yizhai:{cat:'spot', n:'一寨两国', tk:'¥40', hr:'约8:30-18:00',
+  intro:'一个傣族寨子被国境线分成两半,秋千一荡就"出国",水井、佛塔都跨国。',
+  tip:'带身份证;国境线不要跨;景区不大,2小时够'},
+jiegao:{cat:'spot', n:'姐告口岸', tk:'免费', hr:'全天',
+  intro:'瑞丽口岸,国门、免税店、缅甸货车,边境氛围浓。',
+  tip:'国门拍照可以,别越界;免税店逛逛就行'},
+moli:{cat:'spot', n:'莫里热带雨林', tk:'¥50', hr:'约8:30-18:00',
+  intro:'瑞丽近郊的热带雨林,瀑布、绞杀榕、板根,12月依然绿。',
+  tip:'穿防滑鞋,栈道湿;带驱蚊液;走一圈约2小时'},
+// ---- 腾冲 ----
+heshun:{cat:'spot', n:'和顺古镇', tk:'¥55', hr:'全天',
+  intro:'火山脚下的侨乡古镇,图书馆、祠堂、洗衣亭,比丽江安静。',
+  tip:'住古镇里慢慢逛;图书馆、弯楼子值得进;早上人少'},
+guoshang:{cat:'spot', n:'国殇墓园/滇西抗战纪念馆', tk:'免费', hr:'约9:00-17:00,周一闭馆',
+  intro:'中国远征军腾冲战役阵亡将士墓园,纪念馆讲滇西抗战,很沉重。',
+  tip:'保持安静,不喧哗;纪念馆周一闭馆;预留1.5-2小时'},
+huoshan:{cat:'spot', n:'腾冲火山地质公园', tk:'¥40', hr:'约8:00-18:00',
+  intro:'大空山、小空山火山口,爬台阶上到火山口边缘,可看整个火山群。',
+  tip:'大空山台阶约600级,慢慢爬;热气球要早上且看天气'},
+rehai:{cat:'spot', n:'热海景区', tk:'¥78(温泉另付)', hr:'约8:00-20:00',
+  intro:'地热喷泉群,大滚锅沸水翻滚,珍珠泉、姐妹泉;温泉浴谷另收费。',
+  tip:'门票和温泉分开买;大滚锅可煮鸡蛋;泡温泉带泳衣'},
+yinxing:{cat:'spot', n:'银杏村', tk:'¥40', hr:'全天',
+  intro:'固东镇银杏村,满村古银杏,11月中到12月初金黄。',
+  tip:'12月初是尾声,去前问民宿叶子掉没;掉光就别跑40km'},
+tengchong:{cat:'spot', n:'腾冲', tk:'-', hr:'全天',
+  intro:'火山、温泉、古镇、抗战历史,12月白天18℃左右,早晚冷。',
+  tip:'住和顺或市区;热海、火山、北海湿地分三天更松'},
+// ---- 吃的 ----
+daojiujia:{cat:'food', n:'大救驾', price:'人均¥25-40', hr:'午晚',
+  tags:'腾冲名菜·炒饵块',
+  intro:'饵块切片和鸡蛋、火腿、青菜一起炒,传说救过永历皇帝,所以叫"大救驾"。',
+  tip:'趁热吃,凉了发硬;配一碗稀豆粉'},
+xidoufen:{cat:'food', n:'稀豆粉', price:'¥8-12/碗', hr:'早餐',
+  tags:'腾冲早餐·配饵丝',
+  intro:'豌豆粉熬成糊,加辣椒油、姜水、芝麻,配饵丝或油条。',
+  tip:'早上才有,卖完收摊;加饵丝更顶饱'},
+tuguozi:{cat:'food', n:'土锅子', price:'人均¥60-90', hr:'午晚',
+  tags:'腾冲火锅·慢炖',
+  intro:'土陶锅一层层码上酥肉、排骨、芋头、青菜,炭火慢炖,汤鲜。',
+  tip:'2人点小锅;要等30分钟,先点先做'},
+mianwei:{cat:'food', n:'缅味', price:'人均¥30-50', hr:'全天',
+  tags:'瑞丽特色·甩粑粑/茶叶豆',
+  intro:'缅甸奶茶、甩粑粑、茶叶豆、鱼汤米线,瑞丽街头到处都是。',
+  tip:'姐告附近更地道;奶茶偏甜,可以让少糖'},
+};
+
+const FOODGROUPS=[
+['芒市',['sapie','paoluda']],
+['瑞丽',['mianwei']],
+['腾冲',['daojiujia','xidoufen','tuguozi']],
+];
+
+// ==================== 渲染行程 ====================
+const dayChips=document.getElementById('dayChips');
+const dayDetail=document.getElementById('dayDetail');
+function todayId(){
+  const now=new Date();
+  const d=Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-new Date(2026,11,3))/86400000);
+  return (d>=0&&d<=8)? d : -1;
+}
+let curDay=(()=>{const t=todayId();return t>=0?t:0;})();
+let driveMode=true;
+try{driveMode=localStorage.getItem('ynDrive')==='1';}catch(e){}
+function navUrl(q, apple){
+  if(!q) return '';
+  const b='https://api.map.baidu.com/geocoder?address='+encodeURIComponent(q)+'&output=html&src=webapp.yunnan';
+  const a='https://maps.apple.com/?q='+encodeURIComponent(q);
+  return apple? a : b;
+}
+function renderChips(){
+  const t=todayId();
+  dayChips.innerHTML=DAYS.map(d=>`<div class="day-chip ${d.id===curDay?'active':''} ${d.id===t?'is-today':''}" data-d="${d.id}">${d.emoji} ${(d.title.match(/12\/\d+/)||['12/'+(d.id+1)])[0]}${d.id===t?' ·今天':''}</div>`).join('');
+  dayChips.querySelectorAll('.day-chip').forEach(c=>c.onclick=()=>{
+    const sl=dayChips.scrollLeft;
+    curDay=+c.dataset.d;renderChips();renderDay();
+    dayChips.scrollLeft=sl;
+  });
+}
+function renderDay(){
+  const d=DAYS.find(x=>x.id===curDay);
+  const isDrive=!!(driveMode&&DRIVE[d.id]);
+  const items=isDrive?DRIVE[d.id]:d.items;
+  dayDetail.innerHTML=`<div class="card"><div class="bd">
+    <div class="day-title">${d.emoji} ${d.title}${isDrive?' <span class="badge" style="background:#fdebd0;color:#b9770e">自驾版</span>':''}${d.id===todayId()?' <span class="badge" style="background:#eafaf1;color:#1e8449">今天</span>':''}</div>
+    <div class="timeline">${items.map(it=>{
+      const p=POIS[it.poi];
+      return `
+      <div class="item">
+        <div class="t">${it.t}</div>
+        <div class="c">
+          ${p?`<b class="pname" data-poi="${it.poi}">${it.b}<span class="pico">📖</span></b>`:`<b>${it.b}</b>`}
+          <div class="d">${it.d}</div>
+          ${(p&&p.tk&&p.tk!=='-')||it.pr?`<div class="m">${p&&p.tk&&p.tk!=='-'?`<span class="tk">🎫 ${p.tk}</span>`:''}${it.pr?`<span class="pr">💰 ${it.pr}</span>`:''}</div>`:''}
+          ${it.nav?`<div class="navrow"><a class="navbtn g" href="${navUrl(it.nav)}" target="_blank" rel="noopener">🗺️ 百度地图</a><a class="navbtn a" href="${navUrl(it.nav,1)}" target="_blank" rel="noopener">🍎 苹果地图</a></div>`:''}
+        </div>
+      </div>`;}).join('')}
+    </div></div></div>`;
+  dayDetail.querySelectorAll('.pname').forEach(el=>el.onclick=()=>openSheet(el.dataset.poi));
+}
+renderChips();renderDay();
+function renderModeBar(){
+  document.querySelectorAll('#modeBar .mode-btn').forEach(b=>{
+    b.classList.toggle('active',(b.dataset.mode==='1')===driveMode);
+    b.onclick=()=>{
+      driveMode=b.dataset.mode==='1';
+      try{localStorage.setItem('ynDrive',driveMode?'1':'0');}catch(e){}
+      renderModeBar();renderDay();
+    };
+  });
+}
+renderModeBar();
+// 打印/导出PDF模式:#print 展开全部标签页和9天行程
+if(location.hash==='#print'){
+  document.querySelectorAll('.tab-page').forEach(p=>p.classList.add('active'));
+  const wrap=document.createElement('div');
+  for(let i=0;i<DAYS.length;i++){curDay=i;renderDay();wrap.insertAdjacentHTML('beforeend',dayDetail.innerHTML);}
+  dayDetail.innerHTML='';dayDetail.appendChild(wrap);
+}
+
+// ==================== 介绍弹层 ====================
+const sheetMask=document.getElementById('sheetMask');
+function openSheet(k){
+  const p=POIS[k]; if(!p) return;
+  document.getElementById('shCat').textContent=p.cat==='food'?'🍜 美食':'📖 景点';
+  document.getElementById('shNm').textContent=p.n;
+  const row=(icon,label,val)=>`<div class="sheet-row"><div class="k">${icon} ${label}</div><div>${val}</div></div>`;
+  let rows=[`<div class="intro">${p.intro}</div>`];
+  if(p.tk&&p.tk!=='-') rows.push(row('🎫','门票',p.tk));
+  if(p.price) rows.push(row('💰','参考价',p.price));
+  if(p.hr) rows.push(row('🕐','时间',p.hr));
+  if(p.tags) rows.push(row('🍽️','特色',p.tags));
+  if(p.warn) rows.push(row('⚠️','注意',p.warn));
+  if(p.tip) rows.push(row('💡','贴士',p.tip));
+  document.getElementById('shBd').innerHTML=rows.join('');
+  const q=p.n;
+  document.getElementById('shFt').innerHTML=`<a class="navbtn g" target="_blank" rel="noopener" href="${navUrl(q)}">🗺️ 百度地图</a><a class="navbtn a" target="_blank" rel="noopener" href="${navUrl(q,1)}">🍎 苹果地图</a>`;
+  sheetMask.classList.add('show');
+  document.body.style.overflow='hidden';
+}
+function closeSheet(){
+  sheetMask.classList.remove('show');
+  document.body.style.overflow='';
+}
+sheetMask.onclick=e=>{if(e.target===sheetMask)closeSheet();};
+document.getElementById('sheetX').onclick=closeSheet;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();});
+
+// ==================== 城市美食地图 ====================
+const FOODMAP=[
+ ['芒市',['撒撇','泡鲁达','傣味手抓饭','菠萝饭']],
+ ['瑞丽',['甩粑粑','茶叶豆','缅式奶茶','香茅草烤鱼']],
+ ['腾冲',['大救驾','饵丝','稀豆粉','土锅子']],
+];
+const fmEl=document.getElementById('foodMap');
+if(fmEl) fmEl.innerHTML=FOODMAP.map(([c,items])=>`<div style="margin-bottom:10px"><b>${c}</b><br>`+items.map(x=>`<a href="${navUrl(x+' '+c)}" target="_blank" rel="noopener" style="display:inline-block;background:var(--light);color:var(--blue);border-radius:12px;padding:4px 10px;margin:5px 6px 0 0;text-decoration:none;font-size:12.5px">${x}</a>`).join('')+`</div>`).join('');
+
+// ==================== 美食列表 ====================
+const foodList=document.getElementById('foodList');
+foodList.innerHTML=FOODGROUPS.map(([g,keys])=>`
+  <div class="food-grp"><div class="gt">${g}</div>
+  ${keys.map(k=>{const p=POIS[k];return `
+    <div class="food-row" data-poi="${k}">
+      <div><div class="fn">${p.n}</div><div class="ft">${p.tags||''}</div></div>
+      <div class="fp">${p.price||''}</div>
+    </div>`;}).join('')}
+  </div>`).join('');
+foodList.querySelectorAll('.food-row').forEach(el=>el.onclick=()=>openSheet(el.dataset.poi));
+
+// ==================== 清单 ====================
+const CHECKGROUPS=[
+['🪪 证件',['2人身份证(边境必带)','驾照(自驾)','信用卡(押金)','机票行程单','酒店预订单','租车订单','旅游保险单','现金少许']],
+['🧥 衣物(温暖+早晚冷)',['短袖/薄长袖','薄外套/防晒衣','长裤(雨林防蚊)','帽子+墨镜','防滑运动鞋','泳衣(温泉)','拖鞋']],
+['🧴 防晒防蚊',['防晒霜SPF50+','驱蚊液','风油精/无比滴','润唇膏','湿巾']],
+['💊 药品',['感冒药+肠胃药','创可贴','晕车药(山路)','布洛芬','碘伏棉签']],
+['📋 行前任务',['机票:12/5杭州→芒市 / 12/13腾冲→杭州','车票2段:12/5金华→杭州东、12/13杭州东→金华','住宿4家待订(共8晚,2人)','租车:12/5芒市机场取,12/12腾冲还','一寨两国/莫里带身份证','热海门票+温泉分开买','12/12确认还车门店营业时间','12/13 06:10出发去机场,提前约车']],
+['🚗 自驾',['驾照+身份证','信用卡','离线地图(百度/高德)','车充+数据线','墨镜','零钱(停车)']],
+['🛍️ 特产',['保山小粒咖啡','缅甸零食/茶叶','腾冲饵丝','宣纸/油纸伞','玉石翡翠别碰','装箱称重:托运≤20kg']],
+];
+function renderCheck(){
+  const wrap=document.getElementById('checkList');
+  wrap.innerHTML=CHECKGROUPS.map((g,gi)=>`
+    <div class="check-grp"><div class="gt">${g[0]}</div>
+    ${g[1].map((x,xi)=>`<label class="ck"><input type="checkbox" data-k="${gi}-${xi}"><span>${x}</span></label>`).join('')}
+    </div>`).join('');
+  const boxes=[...wrap.querySelectorAll('input')];
+  let store={};
+  try{store=JSON.parse(localStorage.getItem('ynCheckState')||'{}')||{};}catch(e){store={};}
+  boxes.forEach(b=>{
+    b.checked=!!store[b.dataset.k];
+    b.nextElementSibling.classList.toggle('done',b.checked);
+    b.onchange=()=>{
+      store[b.dataset.k]=b.checked;
+      b.nextElementSibling.classList.toggle('done',b.checked);
+      try{localStorage.setItem('ynCheckState',JSON.stringify(store));}catch(e){}
+      updProg();
+    };
+  });
+  updProg();
+  function updProg(){
+    const n=boxes.filter(b=>b.checked).length;
+    document.getElementById('progBar').style.width=(n/boxes.length*100)+'%';
+    document.getElementById('progText').textContent=`${n}/${boxes.length} 已勾选`;
+  }
+}
+renderCheck();
+
+// ==================== 车票购买总表 ====================
+const TRAINS=[
+['12/5','金华→杭州东','10:07-11:01','已开售'],
+['12/13','杭州东→金华','13:40-14:40','已开售'],
+];
+document.getElementById('trainTable').innerHTML='<tr><th>日期</th><th>区间</th><th>买几点</th><th>开售日</th></tr>'+TRAINS.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+
+// ==================== 点餐说法 ====================
+const PHRASES=[
+['微辣','点菜说这句,辣度温和'],
+['不辣','完全不吃辣时用'],
+['少盐','云南菜偏咸,清淡口用'],
+['打包','没吃完带走'],
+['有老人,麻烦安排安静点的位置','家庭用餐常用'],
+['这个辣不辣?','傣味偏酸辣,不吃辣提前说'],
+];
+const pl=document.getElementById('phraseList');
+pl.innerHTML=PHRASES.map(p=>`<div class="phrase" data-j="${p[0]}"><div><div class="jp">${p[0]}</div><div class="zh">${p[1]}</div></div><span style="color:#bbb;font-size:12px">复制</span></div>`).join('');
+pl.querySelectorAll('.phrase').forEach(el=>el.onclick=()=>{
+  navigator.clipboard.writeText(el.dataset.j).then(()=>toast('已复制:'+el.dataset.j)).catch(()=>toast('复制失败'));
+});
+
+
+
+// ==================== 门票明细 ====================
+const TICKETS=[
+ ['一寨两国',40],
+ ['莫里热带雨林',50],
+ ['和顺古镇',55],
+ ['腾冲火山地质公园',40],
+ ['热海景区',78],
+ ['银杏村(可选)',40],
+ ['浴谷温泉(可选)',268],
+];
+const TK_BASE=TICKETS.filter(r=>!/可选/.test(r[0])).reduce((s,r)=>s+r[1],0);
+document.getElementById('ticketTable').innerHTML='<tr><th>景点</th><th>门票(元)</th></tr>'+TICKETS.map(r=>`<tr${/可选/.test(r[0])?' style="color:var(--gray)"':''}><td>${r[0]}</td><td>¥${r[1]}</td></tr>`).join('');
+document.getElementById('tkNote').textContent=`合计约¥${TK_BASE}/人(不含可选项);60-69岁老人多数半价、70+免票,刷身份证核验;⚠️大索道需小程序抢票`;
+
+// ==================== 预算 ====================
+const BUDGET=[
+ ['机票(2人¥3,500含税)',1750,1750],
+ ['火车+接驳(金华往返)',218,218],
+ ['住宿8晚(2人摊)',692,692],
+ ['门票(一寨/莫里/和顺/火山/热海)',263,263],
+ ['餐饮(9天,80-100/天)',800,900],
+ ['租车+油路(8天)',925,925],
+ ['旅游保险',49,49],
+ ['备用(温泉/银杏村/杂项)',100,200],
+];
+const sum=i=>BUDGET.reduce((s,r)=>s+r[i],0);
+const fmt=n=>n.toLocaleString('zh-CN');
+document.getElementById('budgetTable').innerHTML='<tr><th>项目</th><th>人均(元)</th></tr>'+BUDGET.map(r=>`<tr><td>${r[0]}</td><td>${fmt(r[1])} - ${fmt(r[2])}</td></tr>`).join('')+`<tr style="font-weight:700;background:var(--light)"><td>合计(人均)</td><td>${fmt(sum(1))} - ${fmt(sum(2))}</td></tr>`;
+
+// ==================== Tab切换 ====================
+document.querySelectorAll('.bottom .tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.bottom .tab').forEach(x=>x.classList.remove('active'));
+  t.classList.add('active');
+  document.querySelectorAll('.tab-page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+t.dataset.t).classList.add('active');
+  window.scrollTo({top:0});
+});
+
+// ==================== 倒计时 ====================
+function countdown(){
+  const start=new Date('2026-12-05T12:00:00+08:00');
+  const end=new Date('2026-12-13T23:59:59+08:00');
+  const now=new Date();
+  const el=document.getElementById('countdown');
+  if(now<start){
+    el.textContent=`距离出发还有 ${Math.ceil((start-now)/86400000)} 天`;
+  }else if(now<=end){
+    const d=Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-new Date(2026,11,3))/86400000);
+    el.textContent=`行程 Day ${d} · 12月${now.getDate()}日`;
+  }else{
+    el.textContent='行程已结束,愿回忆常新';
+  }
+}
+countdown();
+setInterval(countdown,60000);
+setInterval(()=>{if(todayId()!==-1&&curDay!==todayId())return;renderChips();},600000);
+
+// ==================== Toast ====================
+function toast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),1600);
+}
+
+// ==================== 离线缓存 ====================
+if('serviceWorker' in navigator){
+  addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=6').catch(()=>{}));
+}
+</script>
+</body>
+</html>

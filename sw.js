@@ -1,5 +1,5 @@
-const CACHE = 'yn-trip-v5';
-const ASSETS = ['./', './index.html', './plan-2p.html', './plan-2p-km.html', './manifest.json', './manifest-2p.json', './manifest-2p-km.json', './icon.svg'];
+const CACHE = 'yn-trip-v6';
+const ASSETS = ['./', './index.html', './plan-2p.html', './plan-2p-km.html', './manifest.json', './manifest-2p.json', './manifest-2p-km.json', './manifest-dx.json', './plan-dx.html', './icon.svg'];
 
 self.addEventListener('install', e => {
   e.waitUntil(
