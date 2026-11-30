@@ -190,7 +190,7 @@ table.bd2 th{background:var(--light);color:var(--blue)}
     </div>
     <div class="card">
       <div class="hd">👥 2人出行怎么订</div>
-      <div class="bd" style="font-size:13px"><div><b>房间</b>:1间双床够;和顺住古镇内,石板路不好拖箱,问民宿能不能接</div><div style="margin-top:6px"><b>用车</b>:轿车够用,山路白天走;瑞丽→腾冲200km,加满油</div><div style="margin-top:6px"><b>门票</b>:一寨两国、莫里带身份证;热海门票和温泉分开</div><div style="margin-top:6px;color:#b9770e">⚠️ 12/12 还车17:30,确认门店营业到几点</div></div>
+      <div class="bd" style="font-size:13px"><div><b>房间</b>:1间双床够;和顺住古镇内,石板路不好拖箱,问民宿能不能接</div><div style="margin-top:6px"><b>用车</b>:轿车够用,山路白天走;瑞丽→腾冲200km,加满油</div><div style="margin-top:6px"><b>门票</b>:一寨两国、莫里带身份证;热海门票和温泉分开</div><div style="margin-top:6px;color:#b9770e">⚠️ 12/12 还车最晚20:00,17:30吃完晚饭再还</div></div>
     </div>
     <div class="card">
       <div class="hd">🔀 下午空档怎么用</div>
@@ -240,7 +240,7 @@ table.bd2 th{background:var(--light);color:var(--blue)}
       <div class="hd">🚗 自驾注意(全程)</div>
       <div class="bd" style="font-size:13px">
         <div><b>取车</b>:12/5 17:10 芒市机场取车(一嗨,8天¥1,250);绕车拍视频、记油量;已含全险+异地还车费</div>
-        <div style="margin-top:6px"><b>还车</b>:12/12 17:30 腾冲门店;加满油、拍油表;确认门店营业到几点</div>
+        <div style="margin-top:6px"><b>还车</b>:12/12 20:00 腾冲门店;加满油、拍油表;确认门店营业到几点</div>
         <div style="margin-top:6px"><b>限速</b>:高速100-120;国道60-80;进村40,有减速带</div>
         <div style="margin-top:6px"><b>停车</b>:酒店/民宿基本免费;和顺古镇车停镇外停车场;景区停车¥10-20</div>
         <div style="margin-top:6px"><b>夜路</b>:12月18:40天黑;瑞丽→腾冲200km山路,务必白天走</div>
@@ -261,7 +261,7 @@ table.bd2 th{background:var(--light);color:var(--blue)}
       <div class="bd" style="font-size:13.5px">
         <div>① 车票2段:12/5金华→杭州东、12/13杭州东→金华;开售就买</div>
         <div style="margin-top:6px">② 机票:12/5 杭州12:55→芒市;12/13 腾冲08:05→杭州</div>
-        <div style="margin-top:6px">③ 租车:芒市取、腾冲还,已含异地费+全险;12/12 17:30还车(确认门店营业时间)</div>
+        <div style="margin-top:6px">③ 租车:芒市取、腾冲还,已含异地费+全险;12/12 20:00还车</div>
         <div style="margin-top:6px">④ 一寨两国/莫里带身份证;热海门票和温泉分开买</div>
       </div>
     </div>
@@ -490,12 +490,13 @@ const DAYS=[
   {t:'09:30', b:'退房·装车', d:'行李放车上', nav:'和顺古镇'},
   {t:'10:00', b:'热海景区', d:'大滚锅、珍珠泉;门票与温泉分开', nav:'热海景区', poi:'rehai', pr:'¥78'},
   {t:'12:30', b:'午餐', d:'热海附近', nav:'腾冲', pr:'人均¥30-50'},
-  {t:'14:00', b:'浴谷温泉(可选)', d:'泡2小时;提前问票价', nav:'热海景区', poi:'rehai', pr:'约¥268/人'},
-  {t:'16:30', b:'回酒店取行李', d:'', nav:'腾冲'},
-  {t:'17:30', b:'还车', d:'加满油、拍油表;确认门店营业', nav:'腾冲', pr:'已含'},
-  {t:'18:30', b:'晚餐:大救驾', d:'', nav:'腾冲', poi:'daojiujia', pr:'人均¥30-50'},
-]},
-{id:8, emoji:'🛬', title:'12/13 · 周日 腾冲→杭州', items:[
+  {t:'14:00', b:'浴谷温泉(可选)', d:'泡2小时;带泳衣', nav:'热海景区', poi:'rehai', pr:'约¥268/人'},
+  {t:'16:30', b:'回酒店取行李', d:'行李寄存前台', nav:'腾冲'},
+  {t:'17:30', b:'晚餐:大救驾', d:'还车前先吃饭', nav:'腾冲', poi:'daojiujia', pr:'人均¥30-50'},
+  {t:'19:15', b:'加满油', d:'还车前加满,拍照油表', nav:'腾冲', pr:'油约¥100'},
+  {t:'20:00', b:'还车', d:'门店最晚20:00;拍油表、里程', nav:'腾冲', pr:'已含'},
+  {t:'20:30', b:'回酒店', d:'早点睡,明天05:50起', nav:'腾冲'},
+]},{id:8, emoji:'🛬', title:'12/13 · 周日 腾冲→杭州', items:[
   {t:'05:50', b:'起床+退房', d:'前一晚收拾好', nav:'腾冲'},
   {t:'06:10', b:'出发去驼峰机场', d:'约15分钟;提前约车', nav:'腾冲驼峰机场', pr:'¥30-40/车'},
   {t:'06:40', b:'到机场·值机', d:'08:05起飞,20kg/人', nav:'腾冲驼峰机场'},
